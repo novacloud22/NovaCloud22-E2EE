@@ -1,6 +1,9 @@
 # NovaCloud22 E2EE
 
-Client-side end-to-end encryption modules for NovaCloud22. All cryptography runs in the browser using the Web Crypto API (`crypto.subtle`). The server only stores ciphertext, wrapped keys, and public KDF parameters.
+Client-side end-to-end encryption modules for [NovaCloud22](https://novacloud22.dev). All cryptography runs in the browser using the Web Crypto API (`crypto.subtle`). The server only stores ciphertext, wrapped keys, and public KDF parameters.
+
+- Website: https://novacloud22.dev
+- Security Architecture: https://novacloud22.dev/architecture
 
 ## Key Hierarchy
 
