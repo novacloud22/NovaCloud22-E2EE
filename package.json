@@ -1,0 +1,10 @@
+{
+  "name": "novacloud22-e2ee",
+  "version": "1.0.0",
+  "description": "Client-side end-to-end encryption primitives for NovaCloud22 using Web Crypto.",
+  "type": "module",
+  "license": "AGPL-3.0",
+  "scripts": {
+    "test": "node --test test/e2ee.test.js"
+  }
+}
